@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Testing</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="navigatetonextpage">NavigatetoNextPage</string>
+    <string name="mobileimage">MobileImage</string>
+    <string name="image_is_displayed">Image is Displayed</string>
+</resources>
